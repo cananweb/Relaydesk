@@ -2,9 +2,9 @@ using System.Security.Claims;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Relaudesk.Data;
-using Relaudesk.Models;
-namespace Relaudesk.Controllers;
+using Relaydesk.Data;
+using Relaydesk.Models;
+namespace Relaydesk.Controllers;
 [Authorize]
 public class RequestsController(ApplicationDbContext db) : Controller
 {
