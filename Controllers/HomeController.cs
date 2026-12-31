@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Relaudesk.Data;
-using Relaudesk.Models;
-namespace Relaudesk.Controllers;
+using Relaydesk.Data;
+using Relaydesk.Models;
+namespace Relaydesk.Controllers;
 public class HomeController(ApplicationDbContext db) : Controller
 {
     public async Task<IActionResult> Index()
