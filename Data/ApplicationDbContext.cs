@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
-using Relaudesk.Models;
+using Relaydesk.Models;
 
-namespace Relaudesk.Data;
+namespace Relaydesk.Data;
 public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : IdentityDbContext<ApplicationUser>(options)
 {
     public DbSet<ServiceRequest> ServiceRequests => Set<ServiceRequest>();
