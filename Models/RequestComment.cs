@@ -1,5 +1,5 @@
 using System.ComponentModel.DataAnnotations;
-namespace Relaudesk.Models;
+namespace Relaydesk.Models;
 public class RequestComment
 {
     public int Id { get; set; }
